@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>ArenaX Mobile</title>
+  <link rel="icon" type="image/png" href="logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="grid-bg" aria-hidden="true"></div>
+
+  <main class="phone-frame">
+    <div class="phone-notch" aria-hidden="true"></div>
+
+    <section class="screen active" id="scr-login">
+      <header class="login-brand">
+        <img src="logo.png" alt="ArenaX logo" class="logo-mark">
+        <h1>ARENA<span>X</span></h1>
+        <p>Enter the Arena. Prove Your Worth.</p>
+      </header>
+
+      <form class="form" onsubmit="return false;">
+        <label class="field input-pill">
+          <i class="fa-solid fa-envelope"></i>
+          <input type="email" placeholder="Email" autocomplete="email">
+        </label>
+
+        <label class="field input-pill">
+          <i class="fa-solid fa-lock"></i>
+          <input type="password" placeholder="Password" autocomplete="current-password">
+        </label>
+
+        <button class="btn btn-primary" data-screen="scr-home">LOGIN</button>
+      </form>
+
+      <button class="link-btn">Forgot Password?</button>
+
+      <div class="auth-footer">
+        <p>Don't have an account? <strong>Sign Up</strong></p>
+        <div class="social-row">
+          <button class="social-btn" aria-label="Google"><i class="fa-brands fa-google"></i></button>
+          <button class="social-btn" aria-label="Apple"><i class="fa-brands fa-apple"></i></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="screen" id="scr-home">
+      <header class="top-row">
+        <div class="home-top-right">
+          <button class="wallet-chip"><i class="fa-solid fa-dollar-sign"></i> $245.00</button>
+          <button class="notify-btn" aria-label="Notifications">
+            <i class="fa-regular fa-bell"></i>
+            <span></span>
+          </button>
+        </div>
+      </header>
+      <h2 class="home-title">Ready to compete?</h2>
+
+      <div class="games-strip" id="home-games">
+        <button class="game-tile active">
+          <img src="./ Ax.image/ Tourmenent aear.jpg" alt="FIFA 24">
+          <span>FIFA 24</span>
+        </button>
+        <button class="game-tile">
+          <img src="./ Ax.image/ summit section.jpg" alt="Call of Duty">
+          <span>Call of Duty</span>
+        </button>
+        <button class="game-tile">
+          <img src="./ Ax.image/wel.jpg" alt="NBA 2K24">
+          <span>NBA 2K24</span>
+        </button>
+      </div>
+      <div class="carousel-dots" aria-hidden="true">
+        <span class="active"></span><span></span><span></span>
+      </div>
+
+      <h3>Active Matches</h3>
+      <div class="match-grid">
+        <article class="match-card">
+          <div class="match-head">
+            <div class="avatars">
+              <img src="logo.png" alt="Player">
+              <img src="logo.png" alt="Player">
+            </div>
+            <i class="fa-solid fa-futbol"></i>
+            <div class="avatars right">
+              <img src="logo.png" alt="Player">
+            </div>
+          </div>
+          <strong>$50.00</strong>
+          <button>View Match - 00:45:32</button>
+        </article>
+        <article class="match-card">
+          <div class="match-head">
+            <div class="avatars">
+              <img src="logo.png" alt="Player">
+              <img src="logo.png" alt="Player">
+            </div>
+            <i class="fa-solid fa-gamepad"></i>
+            <div class="avatars right">
+              <img src="logo.png" alt="Player">
+              <img src="logo.png" alt="Player">
+            </div>
+          </div>
+          <strong>$20.00</strong>
+          <button>View Match - 01:12:10</button>
+        </article>
+      </div>
+
+      <h3>Quick Actions</h3>
+      <div class="quick-row">
+        <button class="action-btn" data-screen="scr-create"><i class="fa-solid fa-bolt"></i> Create Match</button>
+        <button class="action-btn ghost" data-screen="scr-tournaments"><i class="fa-solid fa-trophy"></i> Join Tournament</button>
+      </div>
+    </section>
+
+    <section class="screen" id="scr-create">
+      <p class="step-copy">Step 2 of 4</p>
+      <div class="progress-track" aria-hidden="true">
+        <span></span>
+      </div>
+
+      <h2 class="centered">Arena<span>X</span></h2>
+
+      <article class="selected-game">
+        <img src="./ Ax.image/ Tourmenent aear.jpg" alt="Selected game">
+        <div>
+          <h3>FIFA 24</h3>
+          <p>SELECTED GAME</p>
+        </div>
+        <i class="fa-solid fa-circle-check"></i>
+      </article>
+
+      <article class="config-card">
+        <label>
+          Match Type
+          <select>
+            <option>1v1</option>
+            <option>2v2</option>
+          </select>
+        </label>
+
+        <div class="switch-row">
+          <span>Extra Time</span>
+          <button class="switch on" type="button">ON</button>
+        </div>
+        <div class="switch-row">
+          <span>Penalties</span>
+          <button class="switch on" type="button">ON</button>
+        </div>
+
+        <div class="range-row">
+          <span>Match Duration</span>
+          <strong>10 min</strong>
+        </div>
+        <input type="range" min="5" max="30" value="10">
+
+        <div class="stake-card">$25</div>
+      </article>
+
+      <div class="platform-row" id="platform-row">
+        <button class="platform active"><i class="fa-brands fa-playstation"></i> PlayStation</button>
+        <button class="platform"><i class="fa-brands fa-xbox"></i> Xbox</button>
+        <button class="platform"><i class="fa-solid fa-desktop"></i> PC</button>
+      </div>
+
+      <button class="btn btn-primary" data-screen="scr-tournaments">Continue</button>
+    </section>
+
+    <section class="screen" id="scr-tournaments">
+      <header class="top-row">
+        <h2>Tournaments</h2>
+      </header>
+      <div class="chip-row tournament-filters">
+        <button class="chip active">All</button>
+        <button class="chip"><i class="fa-solid fa-circle"></i> Live</button>
+        <button class="chip"><i class="fa-regular fa-calendar"></i> Upcoming</button>
+        <button class="chip"><i class="fa-regular fa-clock"></i> Ended</button>
+      </div>
+
+      <article class="featured-tournament">
+        <div class="featured-head">
+          <img src="./ Ax.image/ Tourmenent aear.jpg" alt="FIFA 24">
+          <h3>Winter Championship 2026</h3>
+        </div>
+        <div class="featured-stats">
+          <div>
+            <p>PRIZE POOL</p>
+            <strong>$5,000</strong>
+          </div>
+          <div>
+            <p>Entry Fee: <strong>$10</strong></p>
+            <p>Participants: <strong>128/256</strong></p>
+          </div>
+          <div class="starts-in">
+            <p>Starts in</p>
+            <strong>2d 14h</strong>
+          </div>
+        </div>
+        <div class="featured-footer">
+          <div>
+            <p>Tournament</p>
+            <strong>Round of 16</strong>
+          </div>
+          <button>Join Now</button>
+        </div>
+      </article>
+
+      <div class="tournament-stack">
+        <article class="tournament-row">
+          <img src="./ Ax.image/ summit section.jpg" alt="Warzone Weekly Clash">
+          <div class="row-copy">
+            <div class="row-title">
+              <h4>Warzone Weekly Clash</h4>
+              <span class="state-pill live">LIVE</span>
+            </div>
+            <p><i class="fa-solid fa-trophy"></i> $1,000 Prize Pool</p>
+            <p><i class="fa-solid fa-ticket"></i> Free Entry</p>
+            <p><i class="fa-solid fa-users"></i> 64 / 100 Participants</p>
+          </div>
+        </article>
+
+        <article class="tournament-row">
+          <img src="./ Ax.image/wel.jpg" alt="Tip-Off Challenge">
+          <div class="row-copy">
+            <div class="row-title">
+              <h4>Tip-Off Challenge</h4>
+              <span class="state-pill upcoming">UPCOMING</span>
+            </div>
+            <p><i class="fa-solid fa-trophy"></i> $500 Prize Pool</p>
+            <p><i class="fa-solid fa-dollar-sign"></i> $5 Entry</p>
+            <p><i class="fa-solid fa-users"></i> 32 / 64 Participants</p>
+          </div>
+        </article>
+
+        <article class="tournament-row">
+          <img src="./ Ax.image/Ax.png" alt="Battle Royale Solo">
+          <div class="row-copy">
+            <div class="row-title">
+              <h4>Battle Royale Solo</h4>
+              <span class="state-pill full">FULL</span>
+            </div>
+            <p><i class="fa-solid fa-trophy"></i> $2,500 Prize Pool</p>
+            <p><i class="fa-solid fa-dollar-sign"></i> $2 Entry</p>
+            <p><i class="fa-solid fa-users"></i> 100 / 100 Participants</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="screen" id="scr-wallet">
+      <header class="top-row">
+        <h2>Wallet</h2>
+      </header>
+      <article class="balance-card">
+        <p>Available Balance</p>
+        <strong>$245.00</strong>
+        <small>+$42.50 this week</small>
+      </article>
+      <div class="quick-row">
+        <button class="action-btn">Add Funds</button>
+        <button class="action-btn ghost">Withdraw</button>
+      </div>
+      <div class="card-list">
+        <article class="line-card"><h4>Winnings</h4><p>+$32.00 · Today</p></article>
+        <article class="line-card"><h4>Entry Fee</h4><p>-$10.00 · Yesterday</p></article>
+      </div>
+    </section>
+
+    <section class="screen" id="scr-profile">
+      <header class="top-row">
+        <h2>Profile</h2>
+      </header>
+      <article class="profile-head">
+        <img src="logo.png" alt="Profile logo">
+        <div>
+          <strong>ClarkRusher</strong>
+          <p>Squad Captain · NA</p>
+        </div>
+      </article>
+      <div class="stats-row">
+        <article><strong>164</strong><span>Wins</span></article>
+        <article><strong>79%</strong><span>Win rate</span></article>
+        <article><strong>#22</strong><span>Region</span></article>
+      </div>
+      <div class="card-list">
+        <button class="line-card row-btn"><span>Notifications</span><i class="fa-solid fa-chevron-right"></i></button>
+        <button class="line-card row-btn"><span>Payment Methods</span><i class="fa-solid fa-chevron-right"></i></button>
+      </div>
+    </section>
+
+    <nav class="bottom-nav" id="bottom-nav" aria-label="Primary">
+      <button class="nav-item active" data-screen="scr-home" aria-label="Home"><i class="fa-solid fa-house"></i></button>
+      <button class="nav-item" data-screen="scr-tournaments" aria-label="Tournaments"><i class="fa-solid fa-trophy"></i></button>
+      <button class="nav-item plus" data-screen="scr-create" aria-label="Create"><i class="fa-solid fa-plus"></i></button>
+      <button class="nav-item" data-screen="scr-wallet" aria-label="Wallet"><i class="fa-solid fa-wallet"></i></button>
+      <button class="nav-item" data-screen="scr-profile" aria-label="Profile"><i class="fa-solid fa-user"></i></button>
+    </nav>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
